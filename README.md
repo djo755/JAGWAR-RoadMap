@@ -19,6 +19,18 @@
 
 ---
 
+## 🖼️ Screenshots
+
+<div align="center">
+
+| Loading | Main view |
+|---------|-----------|
+| ![Loading](docs/loading.png) | ![Main](docs/main.png) |
+
+</div>
+
+---
+
 ## 📖 About
 
 **JAGWAR Roadmap** is a desktop application that guides you through the entire journey of game hacking, step by step. It covers **10 phases, 72 items**, from setting up Visual Studio and learning C++ pointers, to memory reading, pattern scanning, ImGui overlays, ESP, aimbot, and finally researching anti-cheat systems.
