@@ -1,0 +1,36 @@
+{
+  "title": "CS2",
+  "phases": [
+    {
+      "name": {
+        "en": "1. Offsets",
+        "ar": "1. الـ Offsets",
+        "fr": "1. Offsets",
+        "tr": "1. Offsetler",
+        "es": "1. Offsets",
+        "de": "1. Offsets"
+      },
+      "items": [
+        {"id": "cs2.1.1", "text": {"en": "cs2-dumper", "ar": "cs2-dumper", "fr": "cs2-dumper", "tr": "cs2-dumper", "es": "cs2-dumper", "de": "cs2-dumper"}, "link": "https://github.com/a2x/cs2-dumper"},
+        {"id": "cs2.1.2", "text": {"en": "dwLocalPlayerPawn", "ar": "dwLocalPlayerPawn", "fr": "dwLocalPlayerPawn", "tr": "dwLocalPlayerPawn", "es": "dwLocalPlayerPawn", "de": "dwLocalPlayerPawn"}, "link": ""},
+        {"id": "cs2.1.3", "text": {"en": "dwEntityList", "ar": "dwEntityList", "fr": "dwEntityList", "tr": "dwEntityList", "es": "dwEntityList", "de": "dwEntityList"}, "link": ""},
+        {"id": "cs2.1.4", "text": {"en": "dwViewMatrix", "ar": "dwViewMatrix", "fr": "dwViewMatrix", "tr": "dwViewMatrix", "es": "dwViewMatrix", "de": "dwViewMatrix"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "2. Cheat",
+        "ar": "2. الـ Cheat",
+        "fr": "2. Cheat",
+        "tr": "2. Cheat",
+        "es": "2. Cheat",
+        "de": "2. Cheat"
+      },
+      "items": [
+        {"id": "cs2.2.1", "text": {"en": "ESP (box + name + health)", "ar": "ESP (مربع + اسم + صحة)", "fr": "ESP (boîte + nom + santé)", "tr": "ESP (kutu + isim + sağlık)", "es": "ESP (caja + nombre + salud)", "de": "ESP (Box + Name + Gesundheit)"}, "link": ""},
+        {"id": "cs2.2.2", "text": {"en": "Aimbot", "ar": "Aimbot", "fr": "Aimbot", "tr": "Aimbot", "es": "Aimbot", "de": "Aimbot"}, "link": ""},
+        {"id": "cs2.2.3", "text": {"en": "Triggerbot", "ar": "Triggerbot", "fr": "Triggerbot", "tr": "Triggerbot", "es": "Triggerbot", "de": "Triggerbot"}, "link": ""}
+      ]
+    }
+  ]
+}

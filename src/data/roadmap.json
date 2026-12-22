@@ -1,0 +1,197 @@
+{
+  "title": "JAGWAR Roadmap",
+  "phases": [
+    {
+      "name": {
+        "en": "1. C++ Basics",
+        "ar": "1. أساسيات C++",
+        "fr": "1. Bases du C++",
+        "tr": "1. C++ Temelleri",
+        "es": "1. Fundamentos de C++",
+        "de": "1. C++ Grundlagen"
+      },
+      "items": [
+        {"id": "1.1", "text": {"en": "Install Visual Studio 2022 (Desktop C++)", "ar": "تثبيت Visual Studio 2022 (Desktop C++)", "fr": "Installer Visual Studio 2022 (Desktop C++)", "tr": "Visual Studio 2022 kur (Desktop C++)", "es": "Instalar Visual Studio 2022 (Desktop C++)", "de": "Visual Studio 2022 installieren (Desktop C++)"}, "link": "https://visualstudio.microsoft.com/"},
+        {"id": "1.2", "text": {"en": "Create Console project + Hello World", "ar": "إنشاء مشروع Console + Hello World", "fr": "Créer un projet Console + Hello World", "tr": "Console projesi oluştur + Hello World", "es": "Crear proyecto de consola + Hello World", "de": "Konsolenprojekt erstellen + Hello World"}, "link": "https://www.learncpp.com/cpp-tutorial/developing-your-first-program/"},
+        {"id": "1.3", "text": {"en": "Variables and types (int, float, char, bool)", "ar": "المتغيرات والأنواع (int, float, char, bool)", "fr": "Variables et types (int, float, char, bool)", "tr": "Değişkenler ve türler (int, float, char, bool)", "es": "Variables y tipos (int, float, char, bool)", "de": "Variablen und Typen (int, float, char, bool)"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-fundamental-data-types/"},
+        {"id": "1.4", "text": {"en": "Conditionals (if/else/switch)", "ar": "الشروط (if/else/switch)", "fr": "Conditions (if/else/switch)", "tr": "Koşullar (if/else/switch)", "es": "Condicionales (if/else/switch)", "de": "Bedingungen (if/else/switch)"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-if-statements/"},
+        {"id": "1.5", "text": {"en": "Loops (for/while/do-while)", "ar": "الحلقات (for/while/do-while)", "fr": "Boucles (for/while/do-while)", "tr": "Döngüler (for/while/do-while)", "es": "Bucles (for/while/do-while)", "de": "Schleifen (for/while/do-while)"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-loops-and-while-statements/"},
+        {"id": "1.6", "text": {"en": "Functions", "ar": "الدوال (functions)", "fr": "Fonctions", "tr": "Fonksiyonlar", "es": "Funciones", "de": "Funktionen"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-functions/"},
+        {"id": "1.7", "text": {"en": "Arrays and std::vector", "ar": "المصفوفات (arrays) و std::vector", "fr": "Tableaux et std::vector", "tr": "Diziler ve std::vector", "es": "Arrays y std::vector", "de": "Arrays und std::vector"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-stdvector-and-stdarray/"},
+        {"id": "1.8", "text": {"en": "Structs and padding", "ar": "الهياكل (structs) و padding", "fr": "Structures et padding", "tr": "Struct'lar ve padding", "es": "Structs y padding", "de": "Structs und Padding"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-structs-members-and-member-selection/"},
+        {"id": "1.9", "text": {"en": "Pointers — & and *", "ar": "المؤشرات (pointers) — & و *", "fr": "Pointeurs — & et *", "tr": "İşaretçiler — & ve *", "es": "Punteros — & y *", "de": "Zeiger — & und *"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-pointers/"},
+        {"id": "1.10", "text": {"en": "Pointer arithmetic + new/delete", "ar": "Pointer arithmetic + new/delete", "fr": "Arithmétique des pointeurs + new/delete", "tr": "Pointer aritmetiği + new/delete", "es": "Aritmética de punteros + new/delete", "de": "Zeigerarithmetik + new/delete"}, "link": "https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/"},
+        {"id": "1.11", "text": {"en": "Classes (OOP)", "ar": "الكلاسات (OOP)", "fr": "Classes (POO)", "tr": "Sınıflar (OOP)", "es": "Clases (POO)", "de": "Klassen (OOP)"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-classes/"},
+        {"id": "1.12", "text": {"en": "Compilation (compiler/linker)", "ar": "التجميع (compiler/linker)", "fr": "Compilation (compilateur/éditeur de liens)", "tr": "Derleme (derleyici/bağlayıcı)", "es": "Compilación (compilador/enlazador)", "de": "Kompilierung (Compiler/Linker)"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-the-compiler-linker-and-libraries/"},
+        {"id": "1.13", "text": {"en": "Debugging", "ar": "التصحيح (debugging)", "fr": "Débogage", "tr": "Hata ayıklama", "es": "Depuración", "de": "Debugging"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-the-debugger/"},
+        {"id": "1.14", "text": {"en": "Heap vs Stack memory", "ar": "ذاكرة الكومة (heap) vs المكدس (stack)", "fr": "Mémoire Heap vs Stack", "tr": "Heap vs Stack belleği", "es": "Memoria Heap vs Stack", "de": "Heap vs Stack Speicher"}, "link": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/"},
+        {"id": "1.15", "text": {"en": "Hexadecimal notation", "ar": "العرض بالنظام الست عشري (hexadecimal)", "fr": "Notation hexadécimale", "tr": "Onaltılık gösterim", "es": "Notación hexadecimal", "de": "Hexadezimale Notation"}, "link": "https://www.learncpp.com/cpp-tutorial/numeral-systems-decimal-binary-octal-and-hexadecimal/"},
+        {"id": "1.16", "text": {"en": "Bitwise operators — & | ^ << >>", "ar": "العرض على مستوى البتات (bitwise) — & | ^ << >>", "fr": "Opérateurs bit à bit — & | ^ << >>", "tr": "Bitsel operatörler — & | ^ << >>", "es": "Operadores bit a bit — & | ^ << >>", "de": "Bitweise Operatoren — & | ^ << >>"}, "link": "https://www.learncpp.com/cpp-tutorial/bitwise-operators/"},
+        {"id": "1.17", "text": {"en": "static_cast / reinterpret_cast", "ar": "static_cast / reinterpret_cast", "fr": "static_cast / reinterpret_cast", "tr": "static_cast / reinterpret_cast", "es": "static_cast / reinterpret_cast", "de": "static_cast / reinterpret_cast"}, "link": "https://www.learncpp.com/cpp-tutorial/explicit-type-conversion-casting-and-static-cast/"},
+        {"id": "1.18", "text": {"en": "const + references", "ar": "const + references", "fr": "const + références", "tr": "const + referanslar", "es": "const + referencias", "de": "const + Referenzen"}, "link": "https://www.learncpp.com/cpp-tutorial/introduction-to-const-and-constexpr/"}
+      ]
+    },
+    {
+      "name": {
+        "en": "2. Memory Basics + Cheat Engine",
+        "ar": "2. مبادئ الذاكرة + Cheat Engine",
+        "fr": "2. Bases de la mémoire + Cheat Engine",
+        "tr": "2. Bellek Temelleri + Cheat Engine",
+        "es": "2. Fundamentos de memoria + Cheat Engine",
+        "de": "2. Speichergrundlagen + Cheat Engine"
+      },
+      "items": [
+        {"id": "2.1", "text": {"en": "What is memory + base address + offset", "ar": "ما هي الذاكرة + base address + offset", "fr": "Qu'est-ce que la mémoire + adresse de base + décalage", "tr": "Bellek nedir + taban adresi + offset", "es": "Qué es la memoria + dirección base + offset", "de": "Was ist Speicher + Basisadresse + Offset"}, "link": "https://en.wikipedia.org/wiki/Virtual_memory"},
+        {"id": "2.2", "text": {"en": "Install Cheat Engine", "ar": "تثبيت Cheat Engine", "fr": "Installer Cheat Engine", "tr": "Cheat Engine'i kur", "es": "Instalar Cheat Engine", "de": "Cheat Engine installieren"}, "link": "https://www.cheatengine.org/"},
+        {"id": "2.3", "text": {"en": "Search exact value", "ar": "البحث عن قيمة دقيقة (exact value)", "fr": "Rechercher une valeur exacte", "tr": "Kesin değer ara", "es": "Buscar valor exacto", "de": "Exakten Wert suchen"}, "link": "https://wiki.cheatengine.org/index.php?title=Tutorials"},
+        {"id": "2.4", "text": {"en": "Search unknown / changing value", "ar": "البحث عن قيمة غير معروفة / متغيرة", "fr": "Rechercher une valeur inconnue / changeante", "tr": "Bilinmeyen / değişen değer ara", "es": "Buscar valor desconocido / cambiante", "de": "Unbekannten / sich ändernden Wert suchen"}, "link": "https://wiki.cheatengine.org/index.php?title=Unknown_initial_value"},
+        {"id": "2.5", "text": {"en": "Pointer scan + multi-level pointer", "ar": "Pointer scan + multi-level pointer", "fr": "Pointer scan + pointeur multi-niveau", "tr": "Pointer taraması + çok seviyeli pointer", "es": "Escaneo de punteros + puntero multinivel", "de": "Pointer-Scan + mehrstufiger Pointer"}, "link": "https://wiki.cheatengine.org/index.php?title=Pointer_scan"},
+        {"id": "2.6", "text": {"en": "Download AssaultCube + offline bots", "ar": "تحميل AssaultCube + offline bots", "fr": "Télécharger AssaultCube + bots hors ligne", "tr": "AssaultCube indir + çevrimdışı botlar", "es": "Descargar AssaultCube + bots offline", "de": "AssaultCube herunterladen + Offline-Bots"}, "link": "https://assault.cubers.net/"},
+        {"id": "2.7", "text": {"en": "Find health address in AssaultCube", "ar": "إيجاد عنوان الصحة في AssaultCube", "fr": "Trouver l'adresse de santé dans AssaultCube", "tr": "AssaultCube'de sağlık adresini bul", "es": "Encontrar dirección de salud en AssaultCube", "de": "Gesundheitsadresse in AssaultCube finden"}, "link": "https://www.youtube.com/results?search_query=assaultcube+cheat+engine+health"},
+        {"id": "2.8", "text": {"en": "Find ammo address", "ar": "إيجاد عنوان الذخيرة", "fr": "Trouver l'adresse des munitions", "tr": "Mermi adresini bul", "es": "Encontrar dirección de munición", "de": "Munitionsadresse finden"}, "link": "https://www.youtube.com/results?search_query=assaultcube+cheat+engine+ammo"},
+        {"id": "2.9", "text": {"en": "Document results in notes.md", "ar": "توثيق النتائج في notes.md", "fr": "Documenter les résultats dans notes.md", "tr": "Sonuçları notes.md'ye kaydet", "es": "Documentar resultados en notes.md", "de": "Ergebnisse in notes.md dokumentieren"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "3. WinAPI + Memory Reading",
+        "ar": "3. WinAPI + قراءة الذاكرة",
+        "fr": "3. WinAPI + Lecture de mémoire",
+        "tr": "3. WinAPI + Bellek Okuma",
+        "es": "3. WinAPI + Lectura de memoria",
+        "de": "3. WinAPI + Speicher lesen"
+      },
+      "items": [
+        {"id": "3.1", "text": {"en": "OpenProcess / CloseHandle", "ar": "OpenProcess / CloseHandle", "fr": "OpenProcess / CloseHandle", "tr": "OpenProcess / CloseHandle", "es": "OpenProcess / CloseHandle", "de": "OpenProcess / CloseHandle"}, "link": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-openprocess"},
+        {"id": "3.2", "text": {"en": "ReadProcessMemory", "ar": "ReadProcessMemory", "fr": "ReadProcessMemory", "tr": "ReadProcessMemory", "es": "ReadProcessMemory", "de": "ReadProcessMemory"}, "link": "https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-readprocessmemory"},
+        {"id": "3.3", "text": {"en": "WriteProcessMemory", "ar": "WriteProcessMemory", "fr": "WriteProcessMemory", "tr": "WriteProcessMemory", "es": "WriteProcessMemory", "de": "WriteProcessMemory"}, "link": "https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-writeprocessmemory"},
+        {"id": "3.4", "text": {"en": "VirtualQueryEx", "ar": "VirtualQueryEx", "fr": "VirtualQueryEx", "tr": "VirtualQueryEx", "es": "VirtualQueryEx", "de": "VirtualQueryEx"}, "link": "https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualqueryex"},
+        {"id": "3.5", "text": {"en": "GetModuleInformation (module base/size)", "ar": "GetModuleInformation (module base/size)", "fr": "GetModuleInformation (base/taille du module)", "tr": "GetModuleInformation (modül tabanı/boyutu)", "es": "GetModuleInformation (base/tamaño del módulo)", "de": "GetModuleInformation (Modulbasis/Größe)"}, "link": "https://learn.microsoft.com/en-us/windows/win32/api/psapi/nf-psapi-getmoduleinformation"},
+        {"id": "3.6", "text": {"en": "Program that opens notepad.exe and reads 4 bytes", "ar": "برنامج يفتح notepad.exe ويقرا 4 بايت", "fr": "Programme qui ouvre notepad.exe et lit 4 octets", "tr": "notepad.exe'yi açıp 4 bayt okuyan program", "es": "Programa que abre notepad.exe y lee 4 bytes", "de": "Programm, das notepad.exe öffnet und 4 Bytes liest"}, "link": ""},
+        {"id": "3.7", "text": {"en": "Read AssaultCube health from C++", "ar": "قراءة صحة AssaultCube من C++", "fr": "Lire la santé d'AssaultCube depuis C++", "tr": "AssaultCube sağlığını C++'dan oku", "es": "Leer salud de AssaultCube desde C++", "de": "AssaultCube-Gesundheit aus C++ lesen"}, "link": ""},
+        {"id": "3.8", "text": {"en": "Write health (WriteProcessMemory)", "ar": "كتابة الصحة (WriteProcessMemory)", "fr": "Écrire la santé (WriteProcessMemory)", "tr": "Sağlık yaz (WriteProcessMemory)", "es": "Escribir salud (WriteProcessMemory)", "de": "Gesundheit schreiben (WriteProcessMemory)"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "4. Pattern Scanning",
+        "ar": "4. Pattern Scanning",
+        "fr": "4. Pattern Scanning",
+        "tr": "4. Pattern Tarama",
+        "es": "4. Escaneo de patrones",
+        "de": "4. Pattern-Scanning"
+      },
+      "items": [
+        {"id": "4.1", "text": {"en": "Pattern / signature concept + wildcards ??", "ar": "مفهوم pattern / signature + wildcards ??", "fr": "Concept de pattern / signature + wildcards ??", "tr": "Pattern / imza kavramı + wildcards ??", "es": "Concepto de patrón / firma + comodines ??", "de": "Pattern / Signatur-Konzept + Wildcards ??"}, "link": "https://guidedhacking.com/threads/how-to-find-offsets-with-pattern-scanning.16616/"},
+        {"id": "4.2", "text": {"en": "Write findPattern in C++", "ar": "كتابة دالة findPattern في C++", "fr": "Écrire findPattern en C++", "tr": "C++'da findPattern yaz", "es": "Escribir findPattern en C++", "de": "findPattern in C++ schreiben"}, "link": ""},
+        {"id": "4.3", "text": {"en": "rip-relative addressing (displacement)", "ar": "rip-relative addressing (displacement)", "fr": "Adressage rip-relative (déplacement)", "tr": "rip-relative adresleme (displacement)", "es": "Direccionamiento rip-relative (desplazamiento)", "de": "rip-relative Adressierung (Verschiebung)"}, "link": "https://en.wikipedia.org/wiki/X86-64#Addressing_modes"},
+        {"id": "4.4", "text": {"en": "Test on ac_client.exe", "ar": "اختبار على ac_client.exe", "fr": "Tester sur ac_client.exe", "tr": "ac_client.exe üzerinde test et", "es": "Probar en ac_client.exe", "de": "Test auf ac_client.exe"}, "link": ""},
+        {"id": "4.5", "text": {"en": "CLI tool: process + pattern -> addresses", "ar": "أداة CLI: process + pattern -> addresses", "fr": "Outil CLI : process + pattern -> adresses", "tr": "CLI aracı: süreç + pattern -> adresler", "es": "Herramienta CLI: proceso + patrón -> direcciones", "de": "CLI-Tool: Prozess + Pattern -> Adressen"}, "link": ""},
+        {"id": "4.6", "text": {"en": "Try cs2-dumper (optional)", "ar": "تجربة cs2-dumper (اختياري)", "fr": "Essayer cs2-dumper (optionnel)", "tr": "cs2-dumper'ı dene (isteğe bağlı)", "es": "Probar cs2-dumper (opcional)", "de": "cs2-dumper ausprobieren (optional)"}, "link": "https://github.com/a2x/cs2-dumper"}
+      ]
+    },
+    {
+      "name": {
+        "en": "5. Overlay (ImGui + DX11)",
+        "ar": "5. Overlay (ImGui + DX11)",
+        "fr": "5. Overlay (ImGui + DX11)",
+        "tr": "5. Overlay (ImGui + DX11)",
+        "es": "5. Overlay (ImGui + DX11)",
+        "de": "5. Overlay (ImGui + DX11)"
+      },
+      "items": [
+        {"id": "5.1", "text": {"en": "DirectX 11 + swap chain concept", "ar": "مفهوم DirectX 11 + swap chain", "fr": "Concept DirectX 11 + swap chain", "tr": "DirectX 11 + swap chain kavramı", "es": "Concepto de DirectX 11 + swap chain", "de": "DirectX 11 + Swap-Chain Konzept"}, "link": "https://learn.microsoft.com/en-us/windows/win32/direct3d11/overviews-direct3d-11-devices-intro"},
+        {"id": "5.2", "text": {"en": "Hook Present (swap chain)", "ar": "Hook لـ Present (swap chain)", "fr": "Hook Present (swap chain)", "tr": "Present'ı hookla (swap chain)", "es": "Hook a Present (swap chain)", "de": "Present hooken (Swap Chain)"}, "link": "https://github.com/Tony9704/D3D11Hook"},
+        {"id": "5.3", "text": {"en": "Install and link ImGui", "ar": "تثبيت وربط ImGui", "fr": "Installer et lier ImGui", "tr": "ImGui'yi kur ve bağla", "es": "Instalar y enlazar ImGui", "de": "ImGui installieren und einbinden"}, "link": "https://github.com/ocornut/imgui"},
+        {"id": "5.4", "text": {"en": "Draw window + text + box", "ar": "رسم نافذة + نص + مربع", "fr": "Dessiner fenêtre + texte + boîte", "tr": "Pencere + yazı + kutu çiz", "es": "Dibujar ventana + texto + caja", "de": "Fenster + Text + Box zeichnen"}, "link": "https://github.com/ocornut/imgui/tree/master/examples/example_win32_directx11"},
+        {"id": "5.5", "text": {"en": "checkbox / slider", "ar": "checkbox / slider", "fr": "checkbox / slider", "tr": "checkbox / slider", "es": "checkbox / slider", "de": "Checkbox / Slider"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "6. ESP",
+        "ar": "6. ESP",
+        "fr": "6. ESP",
+        "tr": "6. ESP",
+        "es": "6. ESP",
+        "de": "6. ESP"
+      },
+      "items": [
+        {"id": "6.1", "text": {"en": "Vector3 + Matrix 4x4 (view matrix)", "ar": "Vector3 + Matrix 4x4 (view matrix)", "fr": "Vector3 + Matrix 4x4 (view matrix)", "tr": "Vector3 + Matrix 4x4 (view matrix)", "es": "Vector3 + Matrix 4x4 (view matrix)", "de": "Vector3 + Matrix 4x4 (View-Matrix)"}, "link": "https://en.wikipedia.org/wiki/Transformation_matrix"},
+        {"id": "6.2", "text": {"en": "World-to-Screen", "ar": "World-to-Screen", "fr": "World-to-Screen", "tr": "World-to-Screen", "es": "World-to-Screen", "de": "World-to-Screen"}, "link": "https://guidedhacking.com/threads/world-to-screen-tutorial.11942/"},
+        {"id": "6.3", "text": {"en": "Read view matrix from game", "ar": "قراءة view matrix من اللعبة", "fr": "Lire view matrix depuis le jeu", "tr": "Oyundan view matrix oku", "es": "Leer view matrix del juego", "de": "View-Matrix aus dem Spiel lesen"}, "link": ""},
+        {"id": "6.4", "text": {"en": "Read player positions + health + team", "ar": "قراءة مواقع اللاعبين + الصحة + الفريق", "fr": "Lire positions + santé + équipe", "tr": "Oyuncu konumları + sağlık + takım oku", "es": "Leer posiciones + salud + equipo", "de": "Spielerpositionen + Gesundheit + Team lesen"}, "link": ""},
+        {"id": "6.5", "text": {"en": "Draw box around player", "ar": "رسم مربع حول اللاعب", "fr": "Dessiner un cadre autour du joueur", "tr": "Oyuncu etrafına kutu çiz", "es": "Dibujar caja alrededor del jugador", "de": "Box um Spieler zeichnen"}, "link": ""},
+        {"id": "6.6", "text": {"en": "Health bar + name + distance", "ar": "خط الصحة + الاسم + المسافة", "fr": "Barre de santé + nom + distance", "tr": "Sağlık çubuğu + isim + mesafe", "es": "Barra de salud + nombre + distancia", "de": "Gesundheitsbalken + Name + Entfernung"}, "link": ""},
+        {"id": "6.7", "text": {"en": "Snaplines + filter team/dead", "ar": "Snaplines + تصفية الفريق/الميتين", "fr": "Snaplines + filtre équipe/morts", "tr": "Snaplines + takım/ölü filtresi", "es": "Snaplines + filtro equipo/muertos", "de": "Snaplines + Team/Tote filtern"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "7. Aimbot + Triggerbot",
+        "ar": "7. Aimbot + Triggerbot",
+        "fr": "7. Aimbot + Triggerbot",
+        "tr": "7. Aimbot + Triggerbot",
+        "es": "7. Aimbot + Triggerbot",
+        "de": "7. Aimbot + Triggerbot"
+      },
+      "items": [
+        {"id": "7.1", "text": {"en": "Angle calculation (atan2)", "ar": "حساب الزاوية (atan2)", "fr": "Calcul d'angle (atan2)", "tr": "Açı hesaplama (atan2)", "es": "Cálculo de ángulo (atan2)", "de": "Winkelberechnung (atan2)"}, "link": "https://en.wikipedia.org/wiki/Atan2"},
+        {"id": "7.2", "text": {"en": "Best target selection + FOV check", "ar": "اختيار أفضل هدف + FOV check", "fr": "Sélection meilleure cible + FOV check", "tr": "En iyi hedef seçimi + FOV kontrolü", "es": "Selección de mejor objetivo + chequeo FOV", "de": "Beste Zielauswahl + FOV-Check"}, "link": ""},
+        {"id": "7.3", "text": {"en": "Smooth aim", "ar": "Smooth aim (تحريك تدريجي)", "fr": "Visée fluide", "tr": "Yumuşak nişan", "es": "Apuntado suave", "de": "Sanftes Zielen"}, "link": ""},
+        {"id": "7.4", "text": {"en": "Triggerbot (crosshair check)", "ar": "Triggerbot (crosshair check)", "fr": "Triggerbot (crosshair check)", "tr": "Triggerbot (crosshair kontrolü)", "es": "Triggerbot (chequeo de mira)", "de": "Triggerbot (Crosshair-Check)"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "8. Full Project + Release",
+        "ar": "8. مشروع كامل + النشر",
+        "fr": "8. Projet complet + Publication",
+        "tr": "8. Tam Proje + Yayın",
+        "es": "8. Proyecto completo + Lanzamiento",
+        "de": "8. Vollständiges Projekt + Release"
+      },
+      "items": [
+        {"id": "8.1", "text": {"en": "Project structure (src/, CMakeLists.txt)", "ar": "تنظيم المشروع (src/, CMakeLists.txt)", "fr": "Structure du projet (src/, CMakeLists.txt)", "tr": "Proje yapısı (src/, CMakeLists.txt)", "es": "Estructura del proyecto (src/, CMakeLists.txt)", "de": "Projektstruktur (src/, CMakeLists.txt)"}, "link": ""},
+        {"id": "8.2", "text": {"en": "README + comments", "ar": "README + تعليقات", "fr": "README + commentaires", "tr": "README + yorumlar", "es": "README + comentarios", "de": "README + Kommentare"}, "link": ""},
+        {"id": "8.3", "text": {"en": "GIF/video demo", "ar": "GIF/فيديو", "fr": "GIF/vidéo", "tr": "GIF/video", "es": "GIF/video", "de": "GIF/Video"}, "link": ""},
+        {"id": "8.4", "text": {"en": "GitHub repo + release", "ar": "GitHub repo + release", "fr": "Dépôt GitHub + release", "tr": "GitHub repo + release", "es": "Repositorio GitHub + release", "de": "GitHub-Repo + Release"}, "link": "https://github.com/"},
+        {"id": "8.5", "text": {"en": "Post in server (#your-projects)", "ar": "نشر في السيرفر (#your-projects)", "fr": "Publier dans le serveur (#your-projects)", "tr": "Sunucuda paylaş (#your-projects)", "es": "Publicar en el servidor (#your-projects)", "de": "Im Server posten (#your-projects)"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "9. Protected Games (Advanced)",
+        "ar": "9. ألعاب محمية (متقدم)",
+        "fr": "9. Jeux protégés (Avancé)",
+        "tr": "9. Korumalı Oyunlar (İleri)",
+        "es": "9. Juegos protegidos (Avanzado)",
+        "de": "9. Geschützte Spiele (Fortgeschritten)"
+      },
+      "items": [
+        {"id": "9.1", "text": {"en": "VAC / BattlEye / EAC concept", "ar": "مفهوم VAC / BattlEye / EAC", "fr": "Concept VAC / BattlEye / EAC", "tr": "VAC / BattlEye / EAC kavramı", "es": "Concepto VAC / BattlEye / EAC", "de": "VAC / BattlEye / EAC Konzept"}, "link": "https://en.wikipedia.org/wiki/Anti-cheat_software"},
+        {"id": "9.2", "text": {"en": "Manual mapping + DLL injection", "ar": "Manual mapping + DLL injection", "fr": "Manual mapping + injection DLL", "tr": "Manuel eşleme + DLL enjeksiyonu", "es": "Mapeo manual + inyección DLL", "de": "Manuelles Mapping + DLL-Injection"}, "link": "https://github.com/guided-hacking/GuidedHacking-Injector"},
+        {"id": "9.3", "text": {"en": "MinHook", "ar": "MinHook", "fr": "MinHook", "tr": "MinHook", "es": "MinHook", "de": "MinHook"}, "link": "https://github.com/TsudaKageyu/minhook"},
+        {"id": "9.4", "text": {"en": "DMA (PCILeech) — reading", "ar": "DMA (PCILeech) — قراءة", "fr": "DMA (PCILeech) — lecture", "tr": "DMA (PCILeech) — okuma", "es": "DMA (PCILeech) — lectura", "de": "DMA (PCILeech) — Lesen"}, "link": "https://github.com/ufrisk/pcileech"}
+      ]
+    },
+    {
+      "name": {
+        "en": "10. Resources + Tools",
+        "ar": "10. مصادر + أدوات",
+        "fr": "10. Ressources + Outils",
+        "tr": "10. Kaynaklar + Araçlar",
+        "es": "10. Recursos + Herramientas",
+        "de": "10. Ressourcen + Tools"
+      },
+      "items": [
+        {"id": "10.1", "text": {"en": "learncpp.com", "ar": "learncpp.com", "fr": "learncpp.com", "tr": "learncpp.com", "es": "learncpp.com", "de": "learncpp.com"}, "link": "https://www.learncpp.com/"},
+        {"id": "10.2", "text": {"en": "unknowncheats.me", "ar": "unknowncheats.me", "fr": "unknowncheats.me", "tr": "unknowncheats.me", "es": "unknowncheats.me", "de": "unknowncheats.me"}, "link": "https://www.unknowncheats.me/"},
+        {"id": "10.3", "text": {"en": "gamehacking.academy", "ar": "gamehacking.academy", "fr": "gamehacking.academy", "tr": "gamehacking.academy", "es": "gamehacking.academy", "de": "gamehacking.academy"}, "link": "https://gamehacking.academy/"},
+        {"id": "10.4", "text": {"en": "x64dbg", "ar": "x64dbg", "fr": "x64dbg", "tr": "x64dbg", "es": "x64dbg", "de": "x64dbg"}, "link": "https://x64dbg.com/"},
+        {"id": "10.5", "text": {"en": "IDA Free / Ghidra", "ar": "IDA Free / Ghidra", "fr": "IDA Free / Ghidra", "tr": "IDA Free / Ghidra", "es": "IDA Free / Ghidra", "de": "IDA Free / Ghidra"}, "link": "https://ghidra-sre.org/"},
+        {"id": "10.6", "text": {"en": "ReClass.NET", "ar": "ReClass.NET", "fr": "ReClass.NET", "tr": "ReClass.NET", "es": "ReClass.NET", "de": "ReClass.NET"}, "link": "https://github.com/ReClassNET/ReClass.NET"}
+      ]
+    }
+  ]
+}

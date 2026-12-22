@@ -1,0 +1,35 @@
+{
+  "title": "ESP / Overlay",
+  "phases": [
+    {
+      "name": {
+        "en": "1. Math",
+        "ar": "1. الرياضيات",
+        "fr": "1. Mathématiques",
+        "tr": "1. Matematik",
+        "es": "1. Matemáticas",
+        "de": "1. Mathematik"
+      },
+      "items": [
+        {"id": "e.1.1", "text": {"en": "Vector3 / Matrix4x4", "ar": "Vector3 / Matrix4x4", "fr": "Vector3 / Matrix4x4", "tr": "Vector3 / Matrix4x4", "es": "Vector3 / Matrix4x4", "de": "Vector3 / Matrix4x4"}, "link": ""},
+        {"id": "e.1.2", "text": {"en": "World-to-Screen", "ar": "World-to-Screen", "fr": "World-to-Screen", "tr": "World-to-Screen", "es": "World-to-Screen", "de": "World-to-Screen"}, "link": "https://guidedhacking.com/threads/world-to-screen-tutorial.11942/"},
+        {"id": "e.1.3", "text": {"en": "3D distance", "ar": "المسافة 3D", "fr": "Distance 3D", "tr": "3D mesafe", "es": "Distancia 3D", "de": "3D-Abstand"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "2. Overlay",
+        "ar": "2. الـ Overlay",
+        "fr": "2. Overlay",
+        "tr": "2. Overlay",
+        "es": "2. Overlay",
+        "de": "2. Overlay"
+      },
+      "items": [
+        {"id": "e.2.1", "text": {"en": "ImGui + DX11", "ar": "ImGui + DX11", "fr": "ImGui + DX11", "tr": "ImGui + DX11", "es": "ImGui + DX11", "de": "ImGui + DX11"}, "link": "https://github.com/ocornut/imgui"},
+        {"id": "e.2.2", "text": {"en": "Present hook", "ar": "Hook لـ Present", "fr": "Hook Present", "tr": "Present hook", "es": "Hook de Present", "de": "Present-Hook"}, "link": ""},
+        {"id": "e.2.3", "text": {"en": "Draw box + health + name", "ar": "رسم مربع + صحة + اسم", "fr": "Dessiner boîte + santé + nom", "tr": "Kutu + sağlık + isim çiz", "es": "Dibujar caja + salud + nombre", "de": "Box + Gesundheit + Name zeichnen"}, "link": ""}
+      ]
+    }
+  ]
+}
