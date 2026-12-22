@@ -1,0 +1,33 @@
+{
+  "title": "EFT",
+  "phases": [
+    {
+      "name": {
+        "en": "1. Tools",
+        "ar": "1. الأدوات",
+        "fr": "1. Outils",
+        "tr": "1. Araçlar",
+        "es": "1. Herramientas",
+        "de": "1. Werkzeuge"
+      },
+      "items": [
+        {"id": "eft.1.1", "text": {"en": "EFT dumper", "ar": "EFT dumper", "fr": "EFT dumper", "tr": "EFT dumper", "es": "EFT dumper", "de": "EFT dumper"}, "link": ""},
+        {"id": "eft.1.2", "text": {"en": "Unity engine basics", "ar": "أساسيات محرك Unity", "fr": "Bases du moteur Unity", "tr": "Unity motoru temelleri", "es": "Conceptos básicos de Unity", "de": "Unity-Engine Grundlagen"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "2. Anti-Cheat",
+        "ar": "2. الـ Anti-Cheat",
+        "fr": "2. Anti-Cheat",
+        "tr": "2. Anti-Cheat",
+        "es": "2. Anti-Cheat",
+        "de": "2. Anti-Cheat"
+      },
+      "items": [
+        {"id": "eft.2.1", "text": {"en": "BattlEye research", "ar": "بحث BattlEye", "fr": "Recherche BattlEye", "tr": "BattlEye araştırması", "es": "Investigación BattlEye", "de": "BattlEye Recherche"}, "link": ""},
+        {"id": "eft.2.2", "text": {"en": "Bypass techniques (advanced)", "ar": "تقنيات Bypass (متقدم)", "fr": "Techniques de contournement (avancé)", "tr": "Bypass teknikleri (ileri)", "es": "Técnicas de bypass (avanzado)", "de": "Bypass-Techniken (fortgeschritten)"}, "link": ""}
+      ]
+    }
+  ]
+}

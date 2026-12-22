@@ -1,0 +1,36 @@
+{
+  "title": "Reverse Engineering",
+  "phases": [
+    {
+      "name": {
+        "en": "1. Assembly",
+        "ar": "1. لغة التجميع",
+        "fr": "1. Assembleur",
+        "tr": "1. Assembly",
+        "es": "1. Ensamblador",
+        "de": "1. Assembler"
+      },
+      "items": [
+        {"id": "r.1.1", "text": {"en": "x86/x64 registers", "ar": "سجلات x86/x64", "fr": "Registres x86/x64", "tr": "x86/x64 kayıtları", "es": "Registros x86/x64", "de": "x86/x64 Register"}, "link": ""},
+        {"id": "r.1.2", "text": {"en": "Calling conventions", "ar": "اصطلاحات الاستدعاء", "fr": "Conventions d'appel", "tr": "Çağrı kuralları", "es": "Convenciones de llamada", "de": "Aufrufkonventionen"}, "link": ""},
+        {"id": "r.1.3", "text": {"en": "Stack frames", "ar": "إطارات المكدس", "fr": "Frames de pile", "tr": "Yığın çerçeveleri", "es": "Marcos de pila", "de": "Stack-Frames"}, "link": ""},
+        {"id": "r.1.4", "text": {"en": "Instructions: mov, lea, call, ret", "ar": "التعليمات: mov, lea, call, ret", "fr": "Instructions : mov, lea, call, ret", "tr": "Talimatlar: mov, lea, call, ret", "es": "Instrucciones: mov, lea, call, ret", "de": "Anweisungen: mov, lea, call, ret"}, "link": ""}
+      ]
+    },
+    {
+      "name": {
+        "en": "2. Tools",
+        "ar": "2. الأدوات",
+        "fr": "2. Outils",
+        "tr": "2. Araçlar",
+        "es": "2. Herramientas",
+        "de": "2. Werkzeuge"
+      },
+      "items": [
+        {"id": "r.2.1", "text": {"en": "x64dbg basics", "ar": "أساسيات x64dbg", "fr": "Bases de x64dbg", "tr": "x64dbg temelleri", "es": "Conceptos básicos de x64dbg", "de": "x64dbg Grundlagen"}, "link": "https://x64dbg.com/"},
+        {"id": "r.2.2", "text": {"en": "IDA Free / Ghidra", "ar": "IDA Free / Ghidra", "fr": "IDA Free / Ghidra", "tr": "IDA Free / Ghidra", "es": "IDA Free / Ghidra", "de": "IDA Free / Ghidra"}, "link": "https://ghidra-sre.org/"},
+        {"id": "r.2.3", "text": {"en": "ReClass.NET", "ar": "ReClass.NET", "fr": "ReClass.NET", "tr": "ReClass.NET", "es": "ReClass.NET", "de": "ReClass.NET"}, "link": "https://github.com/ReClassNET/ReClass.NET"}
+      ]
+    }
+  ]
+}
